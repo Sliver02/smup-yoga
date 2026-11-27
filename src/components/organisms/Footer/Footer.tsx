@@ -95,7 +95,7 @@ export const Footer = () => {
 					<Col xs={12}>
 						<div className={styles.copyright}>
 							<p>
-								© 2024 SMUP Yoga - All rights reserved |{" "}
+								© 2024 SMUP Yoga - All rights reserved | P.IVA 01296210253 |{" "}
 								<Link href={RouteEnum.PRIVACY}>{t("privacy")}</Link>
 							</p>
 							<p>
